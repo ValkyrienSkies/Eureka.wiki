@@ -16,6 +16,12 @@ The config has an option for the amount of mass a balloon can lift.
 Floaters will add buoyancy to your ship. Too many of them and your ship could end up too light.
 Floaters also have redstone control. You can turn it off completely with a signal of 15, or use lower signals to fine tune their power.
 
+### Ballast
+Ballasts are like the opposite of floaters.
+They weigh your ship down, and lighten up when redstone is applied.
+
+Ballasts can have their on masses and off masses configured individually.
+
 ### Engine
 This block can be placed and fueled to increase a ship’s speed.
 Engines retain heat as they burn through fuel, and this heat will keep your ship moving fast.
