@@ -1,23 +1,24 @@
 ### Ship’s Helm
-This block acts as both a physics infuser and a control seat. Functionality almost identical to the Captain’s Chair, but physical properties are influenced by the ships’ composition. Ship’s Helms also act as gyroscopic stabilizers and dampeners, for simplicity’s sake.
-Model: Ideally a typical ship's helm. Player would be shown seated in front of the helm, helm rotates when ship turns.
+A ship helm is the main brain and control system for your ship.
+Sneak right click to open the GUI where you can assemble/disassemble your ship, align it, and [summon gus]
+Ship controls can be seen in the options menu, but by default are WASD + V/Space for down and up.
+A ship helm will try and keep your ship level, but it's not perfect. Make sure your ship is balanced.
+The controls are relative to the direction of the helm itself, i.e. if your ship is pitched up, forward can make you pitch up.
+
+The config has a number of options for you to fine tune how you want you or your players to control their ship.
 
 ### Balloon
-This block can be placed to increase a ship’s lift. Configurable lift amount.
+This block allows your ship to be ascend. Add more balloons to have more lifting power.
 
-Model: Normal block with a white cloth texture. Colorable?
+The config has an option for the amount of mass a balloon can lift.
 
 ### Floater
-This block can be placed to increase a ship’s buoyancy. Configurable buoyancy amount.
-
-Model: Similar to a balloon, but tinted blue. Texture a bit more solid.
+Floaters will add buoyancy to your ship. Too many of them and your ship could end up too light.
+Floaters also have redstone control. You can turn it off completely with a signal of 15, or use lower signals to fine tune their power.
 
 ### Engine
-This block can be placed (and fueled) to increase a ship’s speed. Configurable speed increase and fuel requirement.
-
-Model: Furnace-like block, more iron-like. Gears on sides.
+This block can be placed and fueled to increase a ship’s speed.
+Engines retain heat as they burn through fuel, and this heat will keep your ship moving fast.
 
 ### Anchor
-This block can be used to hold a ship in place without disabling physics. Right click to activate and deactivate.
-
-Model: An anchor. 
+The anchor holds a ship in place when powered.
