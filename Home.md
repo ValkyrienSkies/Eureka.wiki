@@ -1,4 +1,4 @@
-# VS2 Eureka (name pending)
+# VS2 Eureka
 
 ### Purpose 
 Emulate the gameplay of Davinci’s Vessels/Archimede’s Ships/Plato’s Transporters/[philosopher]’s [boat]/The good old classic Zeppelin mod.
