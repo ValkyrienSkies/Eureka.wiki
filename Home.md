@@ -1,9 +1,5 @@
-# VS2 Eureka
+# Eureka! Ships!
+is an [addon](https://wiki.valkyrienskies.org/wiki/Addon) which allows players to easily assemble [ships](https://wiki.valkyrienskies.org/wiki/Ship) as airships and boats using the [Ship Helm](https://wiki.valkyrienskies.org/wiki/Ship_Helm). Unlike some VS addons, Eureka does not have realistic physics, as the Ship Helm will automatically apply stabilizing forces to any ship it's placed on. Although it was developed from scratch, but its gameplay style is inspired by the now-discontinued [Archimedes' Ships](https://ftb.fandom.com/wiki/Archimedes%27_Ships). It also has many configuration options, such as the maximum amount of blocks a helm can assemble and what blocks can or cannot be assembled. A list of config settings and their descriptions can be found [here](https://wiki.valkyrienskies.org/wiki/Eureka_Config).
 
-### Purpose 
-Emulate the gameplay of Davinci’s Vessels/Archimede’s Ships/Plato’s Transporters/[philosopher]’s [boat]/The good old classic Zeppelin mod.
 
-Ships have several stats influenced by the blocks placed on them:
-* Buoyancy: How well the ship floats in water
-* Lift: How well the ship operates above ground/water
-* Speed: How well the ship moves left/right/forward/backward
+For a complete wiki, visit [wiki.valkyrienskies.org/wiki/Eureka](https://wiki.valkyrienskies.org/wiki/Eureka)
